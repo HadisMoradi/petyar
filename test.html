@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پتیار — [نام صفحه را اینجا بنویسید]</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav>
+    <a href="home.html" class="nav-logo"><span>🐾</span> پتیار</a>
+    <button class="nav-toggle" onclick="toggleNav()">☰</button>
+    <ul class="nav-links" id="navLinks">
+        <li class="nav-dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event)">
+                پرونده دیجیتال کسب و کار <span class="arrow">▾</span>
+            </a>
+            <ul class="dropdown-menu">
+                <li><a href="idea.html">ایده و جرقه اولیه</a></li>
+                <li><a href="maturity.html">بلوغ ایده</a></li>
+                <li><a href="value.html">تحلیل ارزش‌آفرینی</a></li>
+                <li><a href="bmc.html">بوم کسب‌وکار</a></li>
+                <li><a href="market.html">تحلیل بازار و مشتری</a></li>
+                <li><a href="competitors.html">تحلیل صنعت و رقبا</a></li>
+                <li><a href="marketing.html">طرح بازاریابی</a></li>
+                <li><a href="revenue.html">مدل درآمدی و ساختار هزینه</a></li>
+                <li><a href="intermediary.html">تحلیل واسطه‌گری و زنجیره ارزش</a></li>
+                <li><a href="roadmap.html">نقشه راه توسعه</a></li>
+            </ul>
+        </li>
+        <li><a href="home.html" class="nav-cta">درخواست خدمت</a></li>
+    </ul>
+</nav>
+
+<!-- ===== CONTENT (این بخش را برای هر صفحه عوض کن) ===== -->
+<section>
+    <div class="section-header">
+        <div class="section-label">صفحه [شماره صفحه]</div>
+        <h2>[عنوان صفحه]</h2>
+        <p>[توضیح کوتاه]</p>
+    </div>
+
+    <!-- محتوای اختصاصی صفحه را اینجا قرار بده -->
+    <div style="margin-top:40px; background:white; border:1px solid var(--border); border-radius:var(--radius); padding:32px; text-align:center; color:var(--text-muted);">
+        <p style="font-size:18px;">محتوای صفحه [عنوان] اینجا قرار می‌گیرد.</p>
+    </div>
+</section>
+
+
+<!-- ===== CTA ===== -->
+<div class="cta-section">
+    <h2>حیوانتان منتظر است</h2>
+    <p>همین الان اولین درخواست خدمت خود را ثبت کنید</p>
+    <a href="demo.html" class="btn-white">← شروع کنید</a>
+</div>
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>پتیار — ساخته‌شده با ❤️ برای حیوانات خانگی ایران</p>
+    <p style="margin-top:8px; font-size:12px;">پروژه درسی | دانشگاه یزد | <strong>حدیثه مرادی</strong> | شماره دانشجویی: ۴۰۱۴۱۱۹۳ | تجارت الکترونیک ۱۴۰۵</p>
+</footer>
+
+<script>
+    function toggleNav() {
+        document.getElementById('navLinks').classList.toggle('open');
+    }
+    document.querySelectorAll('.nav-links a:not(.dropdown-toggle)').forEach(link => {
+        link.addEventListener('click', () => {
+            document.getElementById('navLinks').classList.remove('open');
+        });
+    });
+
+    function toggleDropdown(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        const parent = e.currentTarget.closest('.nav-dropdown');
+        parent.classList.toggle('open');
+    }
+    document.addEventListener('click', function(e) {
+        if (!e.target.closest('.nav-dropdown')) {
+            document.querySelectorAll('.nav-dropdown.open').forEach(el => el.classList.remove('open'));
+        }
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پتیار — [نام صفحه را اینجا بنویسید]</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav>
+    <a href="home.html" class="nav-logo"><span>🐾</span> پتیار</a>
+    <button class="nav-toggle" onclick="toggleNav()">☰</button>
+    <ul class="nav-links" id="navLinks">
+        <li class="nav-dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event)">
+                پرونده دیجیتال کسب و کار <span class="arrow">▾</span>
+            </a>
+            <ul class="dropdown-menu">
+                <li><a href="idea.html">ایده و جرقه اولیه</a></li>
+                <li><a href="maturity.html">بلوغ ایده</a></li>
+                <li><a href="value.html">تحلیل ارزش‌آفرینی</a></li>
+                <li><a href="bmc.html">بوم کسب‌وکار</a></li>
+                <li><a href="market.html">تحلیل بازار و مشتری</a></li>
+                <li><a href="competitors.html">تحلیل صنعت و رقبا</a></li>
+                <li><a href="marketing.html">طرح بازاریابی</a></li>
+                <li><a href="revenue.html">مدل درآمدی و ساختار هزینه</a></li>
+                <li><a href="intermediary.html">تحلیل واسطه‌گری و زنجیره ارزش</a></li>
+                <li><a href="roadmap.html">نقشه راه توسعه</a></li>
+            </ul>
+        </li>
+        <li><a href="home.html" class="nav-cta">درخواست خدمت</a></li>
+    </ul>
+</nav>
+ 
+<!-- ============ SECTION 6: تحلیل بازار و مشتری ============ -->
+<section>
+  <div class="section-header">
+      <div class="section-label"></div>
+      <h2>تحلیل بازار و مشتری</h2>
+      <p>چه کسانی از پتیار استفاده می‌کنند و بازار چقدر بزرگ است؟</p>
+  </div>
+
+    <!-- Market Size -->
+    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:40px;">
+      <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:24px; text-align:center;">
+        <span style="font-size:32px; font-weight:800; color:var(--primary); display:block;">۱۵+</span>
+        <p style="font-size:13px; color:var(--text-muted); margin-top:4px;">میلیون خانوار دارای حیوان خانگی در ایران</p>
+      </div>
+      <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:24px; text-align:center;">
+        <span style="font-size:32px; font-weight:800; color:var(--primary); display:block;">۴۰٪</span>
+        <p style="font-size:13px; color:var(--text-muted); margin-top:4px;">رشد سالانه بازار خدمات حیوانات خانگی</p>
+      </div>
+      <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:24px; text-align:center;">
+        <span style="font-size:32px; font-weight:800; color:var(--primary); display:block;">۳M+</span>
+        <p style="font-size:13px; color:var(--text-muted); margin-top:4px;">بازار هدف اولیه در تهران و شهرهای بزرگ</p>
+      </div>
+      <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:24px; text-align:center;">
+        <span style="font-size:32px; font-weight:800; color:var(--primary); display:block;">۷۰٪</span>
+        <p style="font-size:13px; color:var(--text-muted); margin-top:4px;">صاحبان حیوان که از موبایل برای خدمات استفاده می‌کنند</p>
+      </div>
+    </div>
+
+    <!-- Segmentation -->
+    <div style="margin-top:32px; background:white; border:1px solid var(--border); border-radius:var(--radius); padding:32px;">
+      <h3 style="margin-bottom:24px;">تقسیم‌بندی بازار</h3>
+      <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:16px;">
+        <div style="padding:20px; background:var(--primary-light); border-radius:var(--radius-sm); border-right:4px solid var(--primary);">
+          <h4 style="color:var(--primary-dark); margin-bottom:8px;">بازار اولیه</h4>
+          <p style="font-size:13px; color:var(--text-muted);">صاحبان سگ و گربه در تهران، اصفهان و یزد. سن ۲۵-۴۵. درآمد متوسط رو به بالا.</p>
+        </div>
+        <div style="padding:20px; background:var(--accent-light); border-radius:var(--radius-sm); border-right:4px solid var(--accent);">
+          <h4 style="color:#993C1D; margin-bottom:8px;">بازار ثانویه</h4>
+          <p style="font-size:13px; color:var(--text-muted);">صاحبان پرندگان، خرگوش و حیوانات کمتر رایج. مسافران که نیاز به پت‌سیتر دارند.</p>
+        </div>
+        <div style="padding:20px; background:#EEEDFE; border-radius:var(--radius-sm); border-right:4px solid #534AB7;">
+          <h4 style="color:#3C3489; margin-bottom:8px;">عرضه‌کنندگان</h4>
+          <p style="font-size:13px; color:var(--text-muted);">دامپزشکان تازه‌کار، آرایشگران خانگی، مربیان مستقل که دنبال مشتری بیشترند.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Personas -->
+    <h3 style="margin-top:40px; margin-bottom:24px;">پرسونای مشتریان</h3>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px;">
+
+      <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:28px;">
+        <div style="display:flex; align-items:center; gap:16px; margin-bottom:20px;">
+          <div style="width:56px; height:56px; border-radius:50%; background:var(--primary-light); display:flex; align-items:center; justify-content:center; font-size:24px; flex-shrink:0;">👩</div>
+          <div>
+            <h4>سارا — ۲۸ ساله</h4>
+            <p style="font-size:13px; color:var(--text-muted);">کارمند شرکت خصوصی | تهران</p>
+          </div>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; font-size:13px;">
+          <div>
+            <p style="font-weight:600; color:var(--text-main); margin-bottom:4px;">نیاز اصلی</p>
+            <p style="color:var(--text-muted);">دامپزشک برای گربه‌اش بدون ترک محل کار</p>
+          </div>
+          <div>
+            <p style="font-weight:600; color:var(--text-main); margin-bottom:4px;">مشکل فعلی</p>
+            <p style="color:var(--text-muted);">کلینیک‌های دور و نوبت‌دهی سخت</p>
+          </div>
+          <div>
+            <p style="font-weight:600; color:var(--text-main); margin-bottom:4px;">رفتار دیجیتال</p>
+            <p style="color:var(--text-muted);">روزانه اینستاگرام، اسنپ، دیجیکالا</p>
+          </div>
+          <div>
+            <p style="font-weight:600; color:var(--text-main); margin-bottom:4px;">دلیل استفاده</p>
+            <p style="color:var(--text-muted);">سرعت، راحتی، تضمین کیفیت</p>
+          </div>
+        </div>
+        <div style="margin-top:16px; padding:12px; background:#FCEBEB; border-radius:var(--radius-sm);">
+          <p style="font-size:13px; color:#A32D2D;"><strong>مانع احتمالی:</strong> نگرانی از ورود غریبه به خانه</p>
+        </div>
+      </div>
+
+      <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:28px;">
+        <div style="display:flex; align-items:center; gap:16px; margin-bottom:20px;">
+          <div style="width:56px; height:56px; border-radius:50%; background:var(--accent-light); display:flex; align-items:center; justify-content:center; font-size:24px; flex-shrink:0;">👨</div>
+          <div>
+            <h4>علی — ۳۵ ساله</h4>
+            <p style="font-size:13px; color:var(--text-muted);">مدیر میانی | اصفهان</p>
+          </div>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; font-size:13px;">
+          <div>
+            <p style="font-weight:600; color:var(--text-main); margin-bottom:4px;">نیاز اصلی</p>
+            <p style="color:var(--text-muted);">پت‌سیتر معتمد برای سفرهای کاری</p>
+          </div>
+          <div>
+            <p style="font-weight:600; color:var(--text-main); margin-bottom:4px;">مشکل فعلی</p>
+            <p style="color:var(--text-muted);">پیدا کردن نگهدارنده مطمئن برای سگش</p>
+          </div>
+          <div>
+            <p style="font-weight:600; color:var(--text-main); margin-bottom:4px;">رفتار دیجیتال</p>
+            <p style="color:var(--text-muted);">اپ‌های سرویس‌دهی، لینکدین، یوتیوب</p>
+          </div>
+          <div>
+            <p style="font-weight:600; color:var(--text-main); margin-bottom:4px;">دلیل استفاده</p>
+            <p style="color:var(--text-muted);">اطمینان از سلامت حیوان در سفر</p>
+          </div>
+        </div>
+        <div style="margin-top:16px; padding:12px; background:#FCEBEB; border-radius:var(--radius-sm);">
+          <p style="font-size:13px; color:#A32D2D;"><strong>مانع احتمالی:</strong> قیمت بالاتر از گزینه‌های سنتی</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Customer Journey -->
+    <div style="margin-top:32px; background:white; border:1px solid var(--border); border-radius:var(--radius); padding:32px;">
+      <h3 style="margin-bottom:24px;">مسیر تصمیم‌گیری مشتری</h3>
+      <div style="display:grid; grid-template-columns:repeat(5,1fr); gap:12px;">
+        <div style="text-align:center; padding:16px; background:var(--bg-section); border-radius:var(--radius-sm);">
+          <div style="font-size:24px; margin-bottom:8px;">🔍</div>
+          <p style="font-size:12px; font-weight:600;">آگاهی</p>
+          <p style="font-size:11px; color:var(--text-muted); margin-top:4px;">جست‌وجو در گوگل یا اینستاگرام</p>
+        </div>
+        <div style="text-align:center; padding:16px; background:var(--bg-section); border-radius:var(--radius-sm);">
+          <div style="font-size:24px; margin-bottom:8px;">💡</div>
+          <p style="font-size:12px; font-weight:600;">علاقه</p>
+          <p style="font-size:11px; color:var(--text-muted); margin-top:4px;">مشاهده خدمات و نظرات</p>
+        </div>
+        <div style="text-align:center; padding:16px; background:var(--bg-section); border-radius:var(--radius-sm);">
+          <div style="font-size:24px; margin-bottom:8px;">⚖️</div>
+          <p style="font-size:12px; font-weight:600;">ارزیابی</p>
+          <p style="font-size:11px; color:var(--text-muted); margin-top:4px;">مقایسه قیمت و امتیاز متخصصان</p>
+        </div>
+        <div style="text-align:center; padding:16px; background:var(--primary-light); border-radius:var(--radius-sm);">
+          <div style="font-size:24px; margin-bottom:8px;">📱</div>
+          <p style="font-size:12px; font-weight:600; color:var(--primary-dark);">رزرو</p>
+          <p style="font-size:11px; color:var(--text-muted); margin-top:4px;">ثبت درخواست و پرداخت</p>
+        </div>
+        <div style="text-align:center; padding:16px; background:var(--primary); border-radius:var(--radius-sm);">
+          <div style="font-size:24px; margin-bottom:8px;">⭐</div>
+          <p style="font-size:12px; font-weight:600; color:white;">تجربه</p>
+          <p style="font-size:11px; color:rgba(255,255,255,0.8); margin-top:4px;">دریافت خدمت و امتیازدهی</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+</div>
+
+<!-- ===== CTA ===== -->
+<div class="cta-section">
+  <h2>حیوانتان منتظر است</h2>
+  <p>همین الان اولین درخواست خدمت خود را ثبت کنید</p>
+  <a href="demo.html" class="btn-white">← شروع کنید</a>
+</div>
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p>پتیار — ساخته‌شده با ❤️ برای حیوانات خانگی ایران</p>
+  <p style="margin-top:8px; font-size:12px;">پروژه درسی | دانشگاه یزد | <strong>حدیثه مرادی</strong> | شماره دانشجویی: ۴۰۱۴۱۱۹۳ | تجارت الکترونیک ۱۴۰۵</p>
+</footer>
+
+<script>
+  function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+  }
+  document.querySelectorAll('.nav-links a:not(.dropdown-toggle)').forEach(link => {
+      link.addEventListener('click', () => {
+          document.getElementById('navLinks').classList.remove('open');
+      });
+  });
+
+  function toggleDropdown(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      const parent = e.currentTarget.closest('.nav-dropdown');
+      parent.classList.toggle('open');
+  }
+  document.addEventListener('click', function(e) {
+      if (!e.target.closest('.nav-dropdown')) {
+          document.querySelectorAll('.nav-dropdown.open').forEach(el => el.classList.remove('open'));
+      }
+  });
+</script>
+</body>
+</html>

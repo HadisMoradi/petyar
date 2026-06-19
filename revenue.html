@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پتیار — [نام صفحه را اینجا بنویسید]</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav>
+    <a href="home.html" class="nav-logo"><span>🐾</span> پتیار</a>
+    <button class="nav-toggle" onclick="toggleNav()">☰</button>
+    <ul class="nav-links" id="navLinks">
+        <li class="nav-dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event)">
+                پرونده دیجیتال کسب و کار <span class="arrow">▾</span>
+            </a>
+            <ul class="dropdown-menu">
+                <li><a href="idea.html">ایده و جرقه اولیه</a></li>
+                <li><a href="maturity.html">بلوغ ایده</a></li>
+                <li><a href="value.html">تحلیل ارزش‌آفرینی</a></li>
+                <li><a href="bmc.html">بوم کسب‌وکار</a></li>
+                <li><a href="market.html">تحلیل بازار و مشتری</a></li>
+                <li><a href="competitors.html">تحلیل صنعت و رقبا</a></li>
+                <li><a href="marketing.html">طرح بازاریابی</a></li>
+                <li><a href="revenue.html">مدل درآمدی و ساختار هزینه</a></li>
+                <li><a href="intermediary.html">تحلیل واسطه‌گری و زنجیره ارزش</a></li>
+                <li><a href="roadmap.html">نقشه راه توسعه</a></li>
+            </ul>
+        </li>
+        <li><a href="home.html" class="nav-cta">درخواست خدمت</a></li>
+    </ul>
+</nav>
+
+
+<!-- ============ SECTION 9: مدل درآمدی ============ -->
+<section>
+  <div class="section-header">
+      <div class="section-label"></div>
+      <h2>مدل درآمدی و ساختار هزینه</h2>
+      <p>پتیار چگونه درآمد کسب می‌کند؟</p>
+  </div>
+
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:40px;">
+
+    <!-- Revenue streams -->
+    <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:28px;">
+      <h3 style="margin-bottom:24px; color:var(--primary);">💰 جریان‌های درآمدی</h3>
+      <div style="display:flex; flex-direction:column; gap:16px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; padding:16px; background:var(--primary-light); border-radius:var(--radius-sm);">
+          <div>
+            <p style="font-weight:600; font-size:14px;">کمیسیون تراکنش</p>
+            <p style="font-size:12px; color:var(--text-muted);">۱۵٪ از هر خدمت انجام‌شده</p>
+          </div>
+          <span style="font-size:13px; font-weight:700; color:var(--primary-dark);">اصلی</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:center; padding:16px; background:var(--bg-section); border-radius:var(--radius-sm);">
+          <div>
+            <p style="font-weight:600; font-size:14px;">اشتراک ماهانه متخصصان</p>
+            <p style="font-size:12px; color:var(--text-muted);">۲۰۰-۵۰۰ هزار تومان در ماه</p>
+          </div>
+          <span style="font-size:13px; font-weight:700; color:var(--text-muted);">ثانوی</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:center; padding:16px; background:var(--bg-section); border-radius:var(--radius-sm);">
+          <div>
+            <p style="font-weight:600; font-size:14px;">نمایش برجسته پروفایل</p>
+            <p style="font-size:12px; color:var(--text-muted);">پرداخت برای دیده شدن بیشتر</p>
+          </div>
+          <span style="font-size:13px; font-weight:700; color:var(--text-muted);">ثانوی</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:center; padding:16px; background:var(--bg-section); border-radius:var(--radius-sm);">
+          <div>
+            <p style="font-weight:600; font-size:14px;">پکیج‌های ترکیبی</p>
+            <p style="font-size:12px; color:var(--text-muted);">بسته‌های ماهانه برای کاربران</p>
+          </div>
+          <span style="font-size:13px; font-weight:700; color:var(--text-muted);">آینده</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cost structure -->
+    <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:28px;">
+      <h3 style="margin-bottom:24px; color:#A32D2D;">📊 ساختار هزینه</h3>
+      <div style="display:flex; flex-direction:column; gap:12px;">
+        <div>
+          <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
+            <span style="font-size:13px;">توسعه و نگهداری اپ</span>
+            <span style="font-size:13px; font-weight:600;">۳۵٪</span>
+          </div>
+          <div style="height:8px; background:var(--bg-alt); border-radius:4px; overflow:hidden;">
+            <div style="height:100%; width:35%; background:var(--primary); border-radius:4px;"></div>
+          </div>
+        </div>
+        <div>
+          <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
+            <span style="font-size:13px;">بازاریابی و جذب کاربر</span>
+            <span style="font-size:13px; font-weight:600;">۳۰٪</span>
+          </div>
+          <div style="height:8px; background:var(--bg-alt); border-radius:4px; overflow:hidden;">
+            <div style="height:100%; width:30%; background:var(--accent); border-radius:4px;"></div>
+          </div>
+        </div>
+        <div>
+          <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
+            <span style="font-size:13px;">تیم پشتیبانی</span>
+            <span style="font-size:13px; font-weight:600;">۲۰٪</span>
+          </div>
+          <div style="height:8px; background:var(--bg-alt); border-radius:4px; overflow:hidden;">
+            <div style="height:100%; width:20%; background:#534AB7; border-radius:4px;"></div>
+          </div>
+        </div>
+        <div>
+          <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
+            <span style="font-size:13px;">سرور و زیرساخت</span>
+            <span style="font-size:13px; font-weight:600;">۱۵٪</span>
+          </div>
+          <div style="height:8px; background:var(--bg-alt); border-radius:4px; overflow:hidden;">
+            <div style="height:100%; width:15%; background:#BA7517; border-radius:4px;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Financial assumptions -->
+  <div style="margin-top:24px; background:white; border:1px solid var(--border); border-radius:var(--radius); padding:28px;">
+    <h3 style="margin-bottom:24px;">فرضیات مالی ساده — سناریوی اولیه</h3>
+    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:16px;">
+      <div style="padding:20px; background:var(--primary-light); border-radius:var(--radius-sm); text-align:center;">
+        <p style="font-size:12px; color:var(--text-muted); margin-bottom:4px;">میانگین هر تراکنش</p>
+        <p style="font-size:22px; font-weight:800; color:var(--primary);">۱۵۰K</p>
+        <p style="font-size:11px; color:var(--text-muted);">تومان</p>
+      </div>
+      <div style="padding:20px; background:var(--primary-light); border-radius:var(--radius-sm); text-align:center;">
+        <p style="font-size:12px; color:var(--text-muted); margin-bottom:4px;">کمیسیون پتیار</p>
+        <p style="font-size:22px; font-weight:800; color:var(--primary);">۲۲.۵K</p>
+        <p style="font-size:11px; color:var(--text-muted);">تومان هر تراکنش</p>
+      </div>
+      <div style="padding:20px; background:var(--primary-light); border-radius:var(--radius-sm); text-align:center;">
+        <p style="font-size:12px; color:var(--text-muted); margin-bottom:4px;">نقطه سربه‌سر</p>
+        <p style="font-size:22px; font-weight:800; color:var(--primary);">۴۴۴</p>
+        <p style="font-size:11px; color:var(--text-muted);">تراکنش در ماه</p>
+      </div>
+      <div style="padding:20px; background:var(--primary-light); border-radius:var(--radius-sm); text-align:center;">
+        <p style="font-size:12px; color:var(--text-muted); margin-bottom:4px;">هزینه جذب هر کاربر</p>
+        <p style="font-size:22px; font-weight:800; color:var(--primary);">۵۰K</p>
+        <p style="font-size:11px; color:var(--text-muted);">تومان تخمینی</p>
+      </div>
+    </div>
+    <div style="margin-top:16px; padding:14px; background:#FAEEDA; border-radius:var(--radius-sm); border-right:4px solid #EF9F27;">
+      <p style="font-size:13px; color:#633806;">
+        ⚠️ <strong>ریسک مالی اصلی:</strong> هزینه جذب متخصصان در مرحله اول بالاست.
+        راهکار: شروع با شهر کوچک‌تر و توسعه تدریجی.
+      </p>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ===== CTA ===== -->
+<div class="cta-section">
+  <h2>حیوانتان منتظر است</h2>
+  <p>همین الان اولین درخواست خدمت خود را ثبت کنید</p>
+  <a href="demo.html" class="btn-white">← شروع کنید</a>
+</div>
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p>پتیار — ساخته‌شده با ❤️ برای حیوانات خانگی ایران</p>
+  <p style="margin-top:8px; font-size:12px;">پروژه درسی | دانشگاه یزد | <strong>حدیثه مرادی</strong> | شماره دانشجویی: ۴۰۱۴۱۱۹۳ | تجارت الکترونیک ۱۴۰۵</p>
+</footer>
+
+<script>
+  function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+  }
+  document.querySelectorAll('.nav-links a:not(.dropdown-toggle)').forEach(link => {
+      link.addEventListener('click', () => {
+          document.getElementById('navLinks').classList.remove('open');
+      });
+  });
+
+  function toggleDropdown(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      const parent = e.currentTarget.closest('.nav-dropdown');
+      parent.classList.toggle('open');
+  }
+  document.addEventListener('click', function(e) {
+      if (!e.target.closest('.nav-dropdown')) {
+          document.querySelectorAll('.nav-dropdown.open').forEach(el => el.classList.remove('open'));
+      }
+  });
+</script>
+</body>
+</html>

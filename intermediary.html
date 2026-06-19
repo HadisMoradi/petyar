@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پتیار — [نام صفحه را اینجا بنویسید]</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav>
+    <a href="home.html" class="nav-logo"><span>🐾</span> پتیار</a>
+    <button class="nav-toggle" onclick="toggleNav()">☰</button>
+    <ul class="nav-links" id="navLinks">
+        <li class="nav-dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event)">
+                پرونده دیجیتال کسب و کار <span class="arrow">▾</span>
+            </a>
+            <ul class="dropdown-menu">
+                <li><a href="idea.html">ایده و جرقه اولیه</a></li>
+                <li><a href="maturity.html">بلوغ ایده</a></li>
+                <li><a href="value.html">تحلیل ارزش‌آفرینی</a></li>
+                <li><a href="bmc.html">بوم کسب‌وکار</a></li>
+                <li><a href="market.html">تحلیل بازار و مشتری</a></li>
+                <li><a href="competitors.html">تحلیل صنعت و رقبا</a></li>
+                <li><a href="marketing.html">طرح بازاریابی</a></li>
+                <li><a href="revenue.html">مدل درآمدی و ساختار هزینه</a></li>
+                <li><a href="intermediary.html">تحلیل واسطه‌گری و زنجیره ارزش</a></li>
+                <li><a href="roadmap.html">نقشه راه توسعه</a></li>
+            </ul>
+        </li>
+        <li><a href="home.html" class="nav-cta">درخواست خدمت</a></li>
+    </ul>
+</nav>
+
+
+<!-- ============ SECTION 10: واسطه‌گری ============ -->
+<section>
+  <div class="section-header">
+      <div class="section-label"></div>
+      <h2>تحلیل واسطه‌گری و زنجیره ارزش</h2>
+      <p>نقش پتیار در زنجیره ارتباط بین متخصص و صاحب حیوان</p>
+  </div>
+
+    <!-- Is it intermediary? -->
+    <div style="margin-top:40px; background:var(--primary); border-radius:var(--radius); padding:32px; color:white; text-align:center;">
+      <h3 style="color:white; margin-bottom:12px;">آیا پتیار ذاتاً یک واسطه‌گر است؟</h3>
+      <p style="color:rgba(255,255,255,0.9); font-size:18px; font-weight:600;">بله — پتیار بین صاحب حیوان و متخصص واسطه می‌کند</p>
+      <p style="color:rgba(255,255,255,0.75); font-size:14px; margin-top:8px;">
+        پتیار خودش خدمت دامپزشکی یا آرایش انجام نمی‌دهد. فقط بستر اتصال، اعتماد و پرداخت را فراهم می‌کند.
+      </p>
+    </div>
+
+    <!-- Value chain -->
+    <div style="margin-top:32px; background:white; border:1px solid var(--border); border-radius:var(--radius); padding:32px;">
+      <h3 style="margin-bottom:24px;">زنجیره ارزش</h3>
+      <div style="display:flex; align-items:center; gap:8px; overflow-x:auto; padding-bottom:8px;">
+        <div style="text-align:center; min-width:120px; padding:16px 12px; background:var(--bg-section); border-radius:var(--radius-sm);">
+          <div style="font-size:24px; margin-bottom:8px;">👤</div>
+          <p style="font-size:12px; font-weight:600;">صاحب حیوان</p>
+          <p style="font-size:11px; color:var(--text-muted);">نیاز دارد</p>
+        </div>
+        <div style="font-size:24px; color:var(--primary);">←</div>
+        <div style="text-align:center; min-width:140px; padding:16px 12px; background:var(--primary-light); border-radius:var(--radius-sm); border:2px solid var(--primary);">
+          <div style="font-size:24px; margin-bottom:8px;">🐾</div>
+          <p style="font-size:12px; font-weight:600; color:var(--primary-dark);">پتیار</p>
+          <p style="font-size:11px; color:var(--text-muted);">واسطه‌گر ارزش‌آفرین</p>
+        </div>
+        <div style="font-size:24px; color:var(--primary);">←</div>
+        <div style="text-align:center; min-width:120px; padding:16px 12px; background:var(--bg-section); border-radius:var(--radius-sm);">
+          <div style="font-size:24px; margin-bottom:8px;">👨‍⚕️</div>
+          <p style="font-size:12px; font-weight:600;">متخصص</p>
+          <p style="font-size:11px; color:var(--text-muted);">خدمت می‌دهد</p>
+        </div>
+        <div style="font-size:24px; color:var(--text-light);">+</div>
+        <div style="text-align:center; min-width:120px; padding:16px 12px; background:var(--bg-section); border-radius:var(--radius-sm);">
+          <div style="font-size:24px; margin-bottom:8px;">💳</div>
+          <p style="font-size:12px; font-weight:600;">درگاه پرداخت</p>
+          <p style="font-size:11px; color:var(--text-muted);">واسطه مالی</p>
+        </div>
+        <div style="font-size:24px; color:var(--text-light);">+</div>
+        <div style="text-align:center; min-width:120px; padding:16px 12px; background:var(--bg-section); border-radius:var(--radius-sm);">
+          <div style="font-size:24px; margin-bottom:8px;">🗺️</div>
+          <p style="font-size:12px; font-weight:600;">سرویس نقشه</p>
+          <p style="font-size:11px; color:var(--text-muted);">واسطه مکانی</p>
+        </div>
+      </div>
+    </div>
+
+<!-- ===== CTA ===== -->
+<div class="cta-section">
+  <h2>حیوانتان منتظر است</h2>
+  <p>همین الان اولین درخواست خدمت خود را ثبت کنید</p>
+  <a href="demo.html" class="btn-white">← شروع کنید</a>
+</div>
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p>پتیار — ساخته‌شده با ❤️ برای حیوانات خانگی ایران</p>
+  <p style="margin-top:8px; font-size:12px;">پروژه درسی | دانشگاه یزد | <strong>حدیثه مرادی</strong> | شماره دانشجویی: ۴۰۱۴۱۱۹۳ | تجارت الکترونیک ۱۴۰۵</p>
+</footer>
+
+<script>
+  function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+  }
+  document.querySelectorAll('.nav-links a:not(.dropdown-toggle)').forEach(link => {
+      link.addEventListener('click', () => {
+          document.getElementById('navLinks').classList.remove('open');
+      });
+  });
+
+  function toggleDropdown(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      const parent = e.currentTarget.closest('.nav-dropdown');
+      parent.classList.toggle('open');
+  }
+  document.addEventListener('click', function(e) {
+      if (!e.target.closest('.nav-dropdown')) {
+          document.querySelectorAll('.nav-dropdown.open').forEach(el => el.classList.remove('open'));
+      }
+  });
+</script>
+</body>
+</html>

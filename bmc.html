@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پتیار — [نام صفحه را اینجا بنویسید]</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav>
+    <a href="home.html" class="nav-logo"><span>🐾</span> پتیار</a>
+    <button class="nav-toggle" onclick="toggleNav()">☰</button>
+    <ul class="nav-links" id="navLinks">
+        <li class="nav-dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event)">
+                پرونده دیجیتال کسب و کار <span class="arrow">▾</span>
+            </a>
+            <ul class="dropdown-menu">
+                <li><a href="idea.html">ایده و جرقه اولیه</a></li>
+                <li><a href="maturity.html">بلوغ ایده</a></li>
+                <li><a href="value.html">تحلیل ارزش‌آفرینی</a></li>
+                <li><a href="bmc.html">بوم کسب‌وکار</a></li>
+                <li><a href="market.html">تحلیل بازار و مشتری</a></li>
+                <li><a href="competitors.html">تحلیل صنعت و رقبا</a></li>
+                <li><a href="marketing.html">طرح بازاریابی</a></li>
+                <li><a href="revenue.html">مدل درآمدی و ساختار هزینه</a></li>
+                <li><a href="intermediary.html">تحلیل واسطه‌گری و زنجیره ارزش</a></li>
+                <li><a href="roadmap.html">نقشه راه توسعه</a></li>
+            </ul>
+        </li>
+        <li><a href="home.html" class="nav-cta">درخواست خدمت</a></li>
+    </ul>
+</nav>
+
+   
+<!-- ============ SECTION 5: بوم کسب‌وکار ============ -->
+<section>
+  <div class="section-header">
+      <div class="section-label"></div>
+      <h2>بوم کسب‌وکار پتیار</h2>
+      <p>Business Model Canvas</p>
+  </div>
+
+  <div style="margin-top:40px; overflow-x:auto;">
+    <div style="min-width:900px;">
+
+      <!-- Row 1: 5 columns -->
+      <div style="display:grid; grid-template-columns:1fr 1fr 1.2fr 1fr 1fr; gap:12px; margin-bottom:12px;">
+
+        <div style="background:white; border:2px solid var(--primary-light); border-radius:var(--radius); padding:20px;">
+          <div style="font-size:11px; font-weight:700; color:var(--primary); text-transform:uppercase; letter-spacing:1px; margin-bottom:12px;">شرکای کلیدی</div>
+          <ul style="font-size:13px; color:var(--text-muted); line-height:2; padding-right:14px;">
+            <li>دامپزشکان مستقل</li>
+            <li>آرایشگران حیوانات</li>
+            <li>مربیان تربیت</li>
+            <li>درگاه پرداخت (زرین‌پال)</li>
+            <li>سرویس نقشه (نشان)</li>
+            <li>اپراتور پیامک</li>
+          </ul>
+        </div>
+
+        <div style="background:white; border:2px solid var(--primary-light); border-radius:var(--radius); padding:20px;">
+          <div style="font-size:11px; font-weight:700; color:var(--primary); text-transform:uppercase; letter-spacing:1px; margin-bottom:12px;">فعالیت‌های کلیدی</div>
+          <ul style="font-size:13px; color:var(--text-muted); line-height:2; padding-right:14px;">
+            <li>جذب و اعتبارسنجی متخصصان</li>
+            <li>مدیریت پلتفرم و اپ</li>
+            <li>پشتیبانی مشتریان</li>
+            <li>بازاریابی و جذب کاربر</li>
+            <li>سیستم امتیازدهی</li>
+            <li>پردازش پرداخت‌ها</li>
+          </ul>
+        </div>
+
+        <div style="background:var(--primary); border-radius:var(--radius); padding:20px; grid-row:span 2;">
+          <div style="font-size:11px; font-weight:700; color:rgba(255,255,255,0.7); text-transform:uppercase; letter-spacing:1px; margin-bottom:12px;">ارزش پیشنهادی</div>
+          <div style="color:white;">
+            <div style="font-size:15px; font-weight:600; margin-bottom:16px;">برای صاحب حیوان:</div>
+            <ul style="font-size:13px; line-height:2.2; padding-right:14px; color:rgba(255,255,255,0.9);">
+              <li>خدمات در محل بدون ترافیک</li>
+              <li>متخصصان تأییدشده</li>
+              <li>قیمت شفاف و پرداخت امن</li>
+              <li>همه خدمات در یک اپ</li>
+            </ul>
+            <div style="font-size:15px; font-weight:600; margin:16px 0 12px;">برای متخصص:</div>
+            <ul style="font-size:13px; line-height:2.2; padding-right:14px; color:rgba(255,255,255,0.9);">
+              <li>مشتری بیشتر</li>
+              <li>مدیریت زمان‌بندی</li>
+              <li>پرداخت آنلاین مطمئن</li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="background:white; border:2px solid var(--primary-light); border-radius:var(--radius); padding:20px;">
+          <div style="font-size:11px; font-weight:700; color:var(--primary); text-transform:uppercase; letter-spacing:1px; margin-bottom:12px;">ارتباط با مشتری</div>
+          <ul style="font-size:13px; color:var(--text-muted); line-height:2; padding-right:14px;">
+            <li>اپ موبایل</li>
+            <li>پشتیبانی آنلاین ۲۴/۷</li>
+            <li>سیستم نظر و امتیاز</li>
+            <li>اطلاع‌رسانی پیامکی</li>
+            <li>برنامه وفاداری</li>
+          </ul>
+        </div>
+
+        <div style="background:white; border:2px solid var(--primary-light); border-radius:var(--radius); padding:20px;">
+          <div style="font-size:11px; font-weight:700; color:var(--primary); text-transform:uppercase; letter-spacing:1px; margin-bottom:12px;">بخش‌های مشتری</div>
+          <ul style="font-size:13px; color:var(--text-muted); line-height:2; padding-right:14px;">
+            <li>صاحبان سگ و گربه</li>
+            <li>صاحبان پرندگان</li>
+            <li>کسانی که مسافرت می‌روند</li>
+            <li>دامپزشکان مستقل</li>
+            <li>آرایشگران خانگی</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Row 2: continues beside value prop -->
+      <div style="display:grid; grid-template-columns:1fr 1fr 1.2fr 1fr 1fr; gap:12px; margin-bottom:12px;">
+
+        <div style="background:white; border:2px solid var(--primary-light); border-radius:var(--radius); padding:20px;">
+          <div style="font-size:11px; font-weight:700; color:var(--primary); text-transform:uppercase; letter-spacing:1px; margin-bottom:12px;">منابع کلیدی</div>
+          <ul style="font-size:13px; color:var(--text-muted); line-height:2; padding-right:14px;">
+            <li>پلتفرم نرم‌افزاری</li>
+            <li>شبکه متخصصان</li>
+            <li>داده کاربران</li>
+            <li>برند و اعتماد</li>
+            <li>تیم فنی و پشتیبانی</li>
+          </ul>
+        </div>
+
+        <div></div><!-- placeholder for grid alignment beside value prop -->
+
+        <div style="background:white; border:2px solid var(--primary-light); border-radius:var(--radius); padding:20px;">
+          <div style="font-size:11px; font-weight:700; color:var(--primary); text-transform:uppercase; letter-spacing:1px; margin-bottom:12px;">کانال‌های توزیع</div>
+          <ul style="font-size:13px; color:var(--text-muted); line-height:2; padding-right:14px;">
+            <li>اپ اندروید و iOS</li>
+            <li>وب‌سایت</li>
+            <li>اینستاگرام و تلگرام</li>
+            <li>معرفی دهان به دهان</li>
+            <li>همکاری با کلینیک‌ها</li>
+          </ul>
+        </div>
+
+        <div></div>
+
+      </div>
+
+      <!-- Row 3: Cost + Revenue -->
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+
+        <div style="background:#FCEBEB; border:2px solid #F7C1C1; border-radius:var(--radius); padding:20px;">
+          <div style="font-size:11px; font-weight:700; color:#A32D2D; text-transform:uppercase; letter-spacing:1px; margin-bottom:12px;">ساختار هزینه</div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+            <div style="font-size:13px; color:#791F1F;">💻 توسعه و نگهداری اپ</div>
+            <div style="font-size:13px; color:#791F1F;">🎯 بازاریابی و جذب کاربر</div>
+            <div style="font-size:13px; color:#791F1F;">👥 تیم پشتیبانی</div>
+            <div style="font-size:13px; color:#791F1F;">☁️ سرور و زیرساخت</div>
+            <div style="font-size:13px; color:#791F1F;">🔒 درگاه پرداخت</div>
+            <div style="font-size:13px; color:#791F1F;">📋 اعتبارسنجی متخصصان</div>
+          </div>
+        </div>
+
+        <div style="background:#EAF3DE; border:2px solid #C0DD97; border-radius:var(--radius); padding:20px;">
+          <div style="font-size:11px; font-weight:700; color:#3B6D11; text-transform:uppercase; letter-spacing:1px; margin-bottom:12px;">جریان‌های درآمدی</div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+            <div style="font-size:13px; color:#27500A;">💸 کمیسیون ۱۵٪ هر تراکنش</div>
+            <div style="font-size:13px; color:#27500A;">📅 اشتراک ماهانه متخصصان</div>
+            <div style="font-size:13px; color:#27500A;">⭐ نمایش برجسته پروفایل</div>
+            <div style="font-size:13px; color:#27500A;">📦 پکیج‌های خدمات ترکیبی</div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- ===== CTA ===== -->
+<div class="cta-section">
+  <h2>حیوانتان منتظر است</h2>
+  <p>همین الان اولین درخواست خدمت خود را ثبت کنید</p>
+  <a href="demo.html" class="btn-white">← شروع کنید</a>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p>پتیار — ساخته‌شده با ❤️ برای حیوانات خانگی ایران</p>
+  <p style="margin-top:8px; font-size:12px;">پروژه درسی | دانشگاه یزد | <strong>حدیثه مرادی</strong> | شماره دانشجویی: ۴۰۱۴۱۱۹۳ | تجارت الکترونیک ۱۴۰۵</p>
+</footer>
+
+<script>
+  function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+  }
+  document.querySelectorAll('.nav-links a:not(.dropdown-toggle)').forEach(link => {
+      link.addEventListener('click', () => {
+          document.getElementById('navLinks').classList.remove('open');
+      });
+  });
+
+  function toggleDropdown(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      const parent = e.currentTarget.closest('.nav-dropdown');
+      parent.classList.toggle('open');
+  }
+  document.addEventListener('click', function(e) {
+      if (!e.target.closest('.nav-dropdown')) {
+          document.querySelectorAll('.nav-dropdown.open').forEach(el => el.classList.remove('open'));
+      }
+  });
+</script>
+</body>
+</html>

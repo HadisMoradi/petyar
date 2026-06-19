@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پتیار — [نام صفحه را اینجا بنویسید]</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav>
+    <a href="home.html" class="nav-logo"><span>🐾</span> پتیار</a>
+    <button class="nav-toggle" onclick="toggleNav()">☰</button>
+    <ul class="nav-links" id="navLinks">
+        <li class="nav-dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event)">
+                پرونده دیجیتال کسب و کار <span class="arrow">▾</span>
+            </a>
+            <ul class="dropdown-menu">
+                <li><a href="idea.html">ایده و جرقه اولیه</a></li>
+                <li><a href="maturity.html">بلوغ ایده</a></li>
+                <li><a href="value.html">تحلیل ارزش‌آفرینی</a></li>
+                <li><a href="bmc.html">بوم کسب‌وکار</a></li>
+                <li><a href="market.html">تحلیل بازار و مشتری</a></li>
+                <li><a href="competitors.html">تحلیل صنعت و رقبا</a></li>
+                <li><a href="marketing.html">طرح بازاریابی</a></li>
+                <li><a href="revenue.html">مدل درآمدی و ساختار هزینه</a></li>
+                <li><a href="intermediary.html">تحلیل واسطه‌گری و زنجیره ارزش</a></li>
+                <li><a href="roadmap.html">نقشه راه توسعه</a></li>
+            </ul>
+        </li>
+        <li><a href="home.html" class="nav-cta">درخواست خدمت</a></li>
+    </ul>
+</nav>
+    
+<!-- ===== CONTENT PAGE ===== -->
+<section>
+    <div class="section-header">
+        <div class="section-label"></div>
+        <h2>ایده و جرقه اولیه</h2>
+        <p>از کجا شروع شد و چرا این ایده انتخاب شد</p>
+    </div>
+
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:32px; margin-top:40px;">
+        <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:32px;">
+            <div style="font-size:36px; margin-bottom:16px;">💡</div>
+            <h3 style="margin-bottom:16px;">جرقه اولیه</h3>
+            <p style="color:var(--text-muted); line-height:1.9; font-size:15px;">
+                چند وقت پیش یکی از دوستانم که یک سگ کوچک دارد مجبور شد برای یک واکسن ساده
+                حیوانش را نیم ساعت در ترافیک ببرد تا به کلینیک برسد. همان موقع من داشتم برای
+                طوطی خودم دنبال یک آرایشگر در محل می‌گشتم که چند روز طول کشید تا یکی پیدا کنم.
+                بعد از آن در یک گروه تلگرامی دیدم که خیلی از صاحبان حیوانات از نبود یک سرویس
+                منظم و سریع شاکی هستند.
+            </p>
+            <div style="margin-top:20px; padding:16px; background:var(--primary-light); border-radius:var(--radius-sm); border-right:4px solid var(--primary);">
+                <p style="color:var(--primary-dark); font-size:14px; font-weight:500;">«کاش یک پلتفرم مثل اسنپ برای خدمات حیوانات خانگی وجود داشت»</p>
+            </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:16px;">
+            <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:24px;">
+                <h4 style="margin-bottom:8px;">🎯 چرا این ایده؟</h4>
+                <p style="color:var(--text-muted); font-size:14px; line-height:1.8;">
+                    مشکل شخصی بود اما نه منحصر به من. هزاران صاحب حیوان در ایران همین مشکل را
+                    دارند و هیچ راه‌حل یکپارچه‌ای وجود ندارد.
+                </p>
+            </div>
+            <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:24px;">
+                <h4 style="margin-bottom:8px;">🌐 تجارت الکترونیک بودن</h4>
+                <p style="color:var(--text-muted); font-size:14px; line-height:1.8;">
+                    بیش از ۹۰٪ فرآیندها آنلاین است: ثبت درخواست، جست‌وجوی متخصص، رزرو وقت،
+                    پرداخت، امتیازدهی و پشتیبانی. تنها خدمت فیزیکی در محل انجام می‌شود.
+                </p>
+            </div>
+            <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:24px;">
+                <h4 style="margin-bottom:8px;">📍 محدوده این پروژه</h4>
+                <p style="color:var(--text-muted); font-size:14px; line-height:1.8;">
+                    در این پروژه تمرکز بر طراحی پلتفرم، مدل کسب‌وکار و دمو سیستم رزرو است.
+                    مخاطب اولیه: صاحبان حیوانات در شهرهای بزرگ (تهران، اصفهان، یزد).
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<div class="cta-section">
+    <h2>حیوانتان منتظر است</h2>
+    <p>همین الان اولین درخواست خدمت خود را ثبت کنید</p>
+    <a href="demo.html" class="btn-white">← شروع کنید</a>
+</div>
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>پتیار — ساخته‌شده با ❤️ برای حیوانات خانگی ایران</p>
+    <p style="margin-top:8px; font-size:12px;">پروژه درسی | دانشگاه یزد | <strong>حدیثه مرادی</strong> | شماره دانشجویی: ۴۰۱۴۱۱۹۳ | تجارت الکترونیک ۱۴۰۵</p>
+</footer>
+
+<script>
+    function toggleNav() {
+        document.getElementById('navLinks').classList.toggle('open');
+    }
+    document.querySelectorAll('.nav-links a:not(.dropdown-toggle)').forEach(link => {
+        link.addEventListener('click', () => {
+            document.getElementById('navLinks').classList.remove('open');
+        });
+    });
+
+    function toggleDropdown(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        const parent = e.currentTarget.closest('.nav-dropdown');
+        parent.classList.toggle('open');
+    }
+    document.addEventListener('click', function(e) {
+        if (!e.target.closest('.nav-dropdown')) {
+            document.querySelectorAll('.nav-dropdown.open').forEach(el => el.classList.remove('open'));
+        }
+    });
+</script>
+</body>
+</html>

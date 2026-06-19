@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پتیار — [نام صفحه را اینجا بنویسید]</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav>
+    <a href="home.html" class="nav-logo"><span>🐾</span> پتیار</a>
+    <button class="nav-toggle" onclick="toggleNav()">☰</button>
+    <ul class="nav-links" id="navLinks">
+        <li class="nav-dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event)">
+                پرونده دیجیتال کسب و کار <span class="arrow">▾</span>
+            </a>
+            <ul class="dropdown-menu">
+                <li><a href="idea.html">ایده و جرقه اولیه</a></li>
+                <li><a href="maturity.html">بلوغ ایده</a></li>
+                <li><a href="value.html">تحلیل ارزش‌آفرینی</a></li>
+                <li><a href="bmc.html">بوم کسب‌وکار</a></li>
+                <li><a href="market.html">تحلیل بازار و مشتری</a></li>
+                <li><a href="competitors.html">تحلیل صنعت و رقبا</a></li>
+                <li><a href="marketing.html">طرح بازاریابی</a></li>
+                <li><a href="revenue.html">مدل درآمدی و ساختار هزینه</a></li>
+                <li><a href="intermediary.html">تحلیل واسطه‌گری و زنجیره ارزش</a></li>
+                <li><a href="roadmap.html">نقشه راه توسعه</a></li>
+            </ul>
+        </li>
+        <li><a href="home.html" class="nav-cta">درخواست خدمت</a></li>
+    </ul>
+</nav>
+
+<!-- ============ SECTION 3: بلوغ ایده ============ -->
+<section>
+  <div class="section-header">
+      <div class="section-label"></div>
+      <h2>بلوغ ایده</h2>
+      <p>بررسی ایده از زوایای مختلف برای اطمینان از واقعی بودن فرصت</p>
+  </div>
+
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:40px;">
+
+    <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:28px;">
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:16px;">
+        <div style="width:32px; height:32px; background:var(--primary-light); border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; color:var(--primary);">۱</div>
+        <h4>آیا کسی منتظر این ایده است؟</h4>
+      </div>
+      <p style="color:var(--text-muted); font-size:14px; line-height:1.8;">
+        بله. تعداد حیوانات خانگی در شهرهای بزرگ ایران به‌شدت افزایش یافته. صاحبان آنها
+        در گروه‌های آنلاین دائماً به‌دنبال دامپزشک یا آرایشگر می‌گردند. هیچ پلتفرم
+        متمرکزی این نیاز را پاسخ نمی‌دهد.
+      </p>
+      <div style="margin-top:12px; padding:10px 14px; background:var(--primary-light); border-radius:var(--radius-sm);">
+        <span style="font-size:13px; color:var(--primary-dark); font-weight:500;">✓ بازار آماده است</span>
+      </div>
+    </div>
+
+    <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:28px;">
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:16px;">
+        <div style="width:32px; height:32px; background:var(--primary-light); border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; color:var(--primary);">۲</div>
+        <h4>دلبستگی شخصی یا مشکل واقعی؟</h4>
+      </div>
+      <p style="color:var(--text-muted); font-size:14px; line-height:1.8;">
+        ایده از تجربه شخصی شروع شد اما مشکل برای دو گروه واقعی است: صاحبان حیوان
+        که وقت و انرژی ذخیره می‌کنند، و متخصصانی که مشتری بیشتر پیدا می‌کنند.
+        یک برد دوطرفه واقعی.
+      </p>
+      <div style="margin-top:12px; padding:10px 14px; background:var(--primary-light); border-radius:var(--radius-sm);">
+        <span style="font-size:13px; color:var(--primary-dark); font-weight:500;">✓ مشکل واقعی دو گروه</span>
+      </div>
+    </div>
+
+    <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:28px;">
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:16px;">
+        <div style="width:32px; height:32px; background:var(--primary-light); border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; color:var(--primary);">۳</div>
+        <h4>نوع ایده: جدید، ترکیبی یا تطبیقی؟</h4>
+      </div>
+      <p style="color:var(--text-muted); font-size:14px; line-height:1.8;">
+        <strong>ترکیبی + تطبیقی:</strong> مدل پلتفرم دوسویه (مثل اسنپ) با خدمات تخصصی
+        حیوانات ترکیب شده. در کشورهای پیشرفته نمونه‌هایی وجود دارد که با شرایط
+        ایران تطبیق داده شده.
+      </p>
+      <div style="margin-top:12px; padding:10px 14px; background:#EEEDFE; border-radius:var(--radius-sm);">
+        <span style="font-size:13px; color:#534AB7; font-weight:500;">🔀 ترکیبی + تطبیقی</span>
+      </div>
+    </div>
+
+    <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:28px;">
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:16px;">
+        <div style="width:32px; height:32px; background:var(--primary-light); border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; color:var(--primary);">۴</div>
+        <h4>تا چه مقیاسی می‌تواند بزرگ شود؟</h4>
+      </div>
+      <p style="color:var(--text-muted); font-size:14px; line-height:1.8;">
+        شروع از یک شهر (یزد یا تهران) → شهرهای بزرگ → سراسر ایران.
+        محدودیت اصلی پیدا کردن متخصصان معتبر است، نه زیرساخت فنی.
+        پتانسیل چند میلیون خانوار در ایران.
+      </p>
+      <div style="margin-top:12px; padding:10px 14px; background:var(--primary-light); border-radius:var(--radius-sm);">
+        <span style="font-size:13px; color:var(--primary-dark); font-weight:500;">📈 قابل توسعه ملی</span>
+      </div>
+    </div>
+
+    <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:28px;">
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:16px;">
+        <div style="width:32px; height:32px; background:var(--primary-light); border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; color:var(--primary);">۵</div>
+        <h4>مشتریان حاضرند پول بدهند؟</h4>
+      </div>
+      <p style="color:var(--text-muted); font-size:14px; line-height:1.8;">
+        بله. هم صاحبان حیوان (برای راحتی و کیفیت) و هم متخصصان (برای مشتری بیشتر)
+        انگیزه پرداخت دارند. کسی که سگش مریض است صبر نمی‌کند و حاضر به پرداخت
+        اضافه برای خدمت در محل است.
+      </p>
+      <div style="margin-top:12px; padding:10px 14px; background:var(--primary-light); border-radius:var(--radius-sm);">
+        <span style="font-size:13px; color:var(--primary-dark); font-weight:500;">✓ تمایل به پرداخت تأیید شده</span>
+      </div>
+    </div>
+
+    <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:28px;">
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:16px;">
+        <div style="width:32px; height:32px; background:var(--primary-light); border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; color:var(--primary);">۶</div>
+        <h4>امکان ارزیابی میدانی؟</h4>
+      </div>
+      <p style="color:var(--text-muted); font-size:14px; line-height:1.8;">
+        بله. شروع با یک کانال تلگرام ساده، هماهنگی دستی با ۲-۳ دامپزشک و آرایشگر،
+        ثبت درخواست‌ها در اکسل. با حداقل هزینه می‌توان واکنش بازار را سنجید.
+      </p>
+      <div style="margin-top:12px; padding:10px 14px; background:var(--primary-light); border-radius:var(--radius-sm);">
+        <span style="font-size:13px; color:var(--primary-dark); font-weight:500;">✓ MVP ساده و کم‌هزینه ممکن است</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- شکست و رقبا -->
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:20px;">
+
+    <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:28px;">
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:16px;">
+        <div style="width:32px; height:32px; background:#FCEBEB; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; color:#A32D2D;">۷</div>
+        <h4>اگر شکست بخورد، چرا؟</h4>
+      </div>
+      <ul style="color:var(--text-muted); font-size:14px; line-height:2; padding-right:16px;">
+        <li>متخصصان همکاری نکنند</li>
+        <li>کاربران اعتماد نکنند</li>
+        <li>کیفیت خدمات پایین باشد</li>
+        <li>رقیب بزرگ (اسنپ) وارد بازار شود</li>
+        <li>مشکلات فنی و امنیتی</li>
+      </ul>
+      <p style="color:var(--text-muted); font-size:13px; margin-top:12px; font-style:italic;">
+        راهکار: تمرکز بر یک بخش خاص + سیستم اعتبارسنجی قوی
+      </p>
+    </div>
+
+    <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:28px;">
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:16px;">
+        <div style="width:32px; height:32px; background:var(--accent-light); border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; color:var(--accent);">۸</div>
+        <h4>پول مشتری قبلاً کجا می‌رفت؟</h4>
+      </div>
+      <ul style="color:var(--text-muted); font-size:14px; line-height:2; padding-right:16px;">
+        <li>دامپزشکان پیداشده از اینستاگرام (با استرس)</li>
+        <li>دوستان و آشنایان متخصص (غیررسمی)</li>
+        <li>آگهی‌های دیوار و شیپور (بدون تضمین)</li>
+        <li>تحمل کردن و خوددرمانی (خطرناک)</li>
+      </ul>
+      <p style="color:var(--text-muted); font-size:13px; margin-top:12px; font-style:italic;">
+        هیچ‌کدام یک راه‌حل کامل، امن و یکپارچه نبودند.
+      </p>
+    </div>
+
+  </div>
+</section>
+<!-- ===== CTA ===== -->
+<div class="cta-section">
+    <h2>حیوانتان منتظر است</h2>
+    <p>همین الان اولین درخواست خدمت خود را ثبت کنید</p>
+    <a href="demo.html" class="btn-white">← شروع کنید</a>
+</div>
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>پتیار — ساخته‌شده با ❤️ برای حیوانات خانگی ایران</p>
+    <p style="margin-top:8px; font-size:12px;">پروژه درسی | دانشگاه یزد | <strong>حدیثه مرادی</strong> | شماره دانشجویی: ۴۰۱۴۱۱۹۳ | تجارت الکترونیک ۱۴۰۵</p>
+</footer>
+
+<script>
+    function toggleNav() {
+        document.getElementById('navLinks').classList.toggle('open');
+    }
+    document.querySelectorAll('.nav-links a:not(.dropdown-toggle)').forEach(link => {
+        link.addEventListener('click', () => {
+            document.getElementById('navLinks').classList.remove('open');
+        });
+    });
+
+    function toggleDropdown(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        const parent = e.currentTarget.closest('.nav-dropdown');
+        parent.classList.toggle('open');
+    }
+    document.addEventListener('click', function(e) {
+        if (!e.target.closest('.nav-dropdown')) {
+            document.querySelectorAll('.nav-dropdown.open').forEach(el => el.classList.remove('open'));
+        }
+    });
+</script>
+</body>
+</html>

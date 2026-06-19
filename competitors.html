@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پتیار — [نام صفحه را اینجا بنویسید]</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav>
+    <a href="home.html" class="nav-logo"><span>🐾</span> پتیار</a>
+    <button class="nav-toggle" onclick="toggleNav()">☰</button>
+    <ul class="nav-links" id="navLinks">
+        <li class="nav-dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event)">
+                پرونده دیجیتال کسب و کار <span class="arrow">▾</span>
+            </a>
+            <ul class="dropdown-menu">
+                <li><a href="idea.html">ایده و جرقه اولیه</a></li>
+                <li><a href="maturity.html">بلوغ ایده</a></li>
+                <li><a href="value.html">تحلیل ارزش‌آفرینی</a></li>
+                <li><a href="bmc.html">بوم کسب‌وکار</a></li>
+                <li><a href="market.html">تحلیل بازار و مشتری</a></li>
+                <li><a href="competitors.html">تحلیل صنعت و رقبا</a></li>
+                <li><a href="marketing.html">طرح بازاریابی</a></li>
+                <li><a href="revenue.html">مدل درآمدی و ساختار هزینه</a></li>
+                <li><a href="intermediary.html">تحلیل واسطه‌گری و زنجیره ارزش</a></li>
+                <li><a href="roadmap.html">نقشه راه توسعه</a></li>
+            </ul>
+        </li>
+        <li><a href="home.html" class="nav-cta">درخواست خدمت</a></li>
+    </ul>
+</nav>
+
+<!-- ============ SECTION 7: تحلیل رقبا ============ -->
+<section>
+    <div class="section-header">
+        <div class="section-label"></div>
+        <h2>تحلیل صنعت و رقبا</h2>
+        <p>جایگاه پتیار در میان گزینه‌های موجود</p>
+      </div>
+
+  <!-- Trends -->
+  <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:40px;">
+    <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:20px;">
+      <div style="font-size:24px; margin-bottom:8px;">📈</div>
+      <h4 style="margin-bottom:8px;">رشد حیوانات خانگی</h4>
+      <p style="font-size:13px; color:var(--text-muted);">تعداد خانوارهای دارای حیوان خانگی در ایران طی ۵ سال گذشته دو برابر شده.</p>
+    </div>
+    <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:20px;">
+      <div style="font-size:24px; margin-bottom:8px;">📱</div>
+      <h4 style="margin-bottom:8px;">اقتصاد درخواستی</h4>
+      <p style="font-size:13px; color:var(--text-muted);">موفقیت اسنپ و تپسی ذهنیت «خدمت در محل» را در ایران جا انداخته.</p>
+    </div>
+    <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:20px;">
+      <div style="font-size:24px; margin-bottom:8px;">🏙️</div>
+      <h4 style="margin-bottom:8px;">شهرنشینی</h4>
+      <p style="font-size:13px; color:var(--text-muted);">زندگی آپارتمانی و مشغله بیشتر، نیاز به خدمات درخواستی را افزایش داده.</p>
+    </div>
+  </div>
+
+  <!-- Comparison Table -->
+  <div style="margin-top:32px; background:white; border:1px solid var(--border); border-radius:var(--radius); overflow:hidden;">
+    <div style="padding:20px 28px; background:var(--primary); color:white;">
+      <h3 style="color:white;">جدول مقایسه رقبا و جایگزین‌ها</h3>
+    </div>
+    <div style="overflow-x:auto;">
+      <table style="width:100%; border-collapse:collapse; font-size:13px;">
+        <thead>
+          <tr style="background:var(--bg-section);">
+            <th style="padding:14px 20px; text-align:right; border-bottom:1px solid var(--border); font-weight:600;">نام</th>
+            <th style="padding:14px 20px; text-align:right; border-bottom:1px solid var(--border); font-weight:600;">نوع</th>
+            <th style="padding:14px 20px; text-align:right; border-bottom:1px solid var(--border); font-weight:600;">مشتری هدف</th>
+            <th style="padding:14px 20px; text-align:right; border-bottom:1px solid var(--border); font-weight:600;">نقاط قوت</th>
+            <th style="padding:14px 20px; text-align:right; border-bottom:1px solid var(--border); font-weight:600;">نقاط ضعف</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="background:var(--primary-light);">
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border); font-weight:700; color:var(--primary-dark);">🐾 پتیار</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border);">پلتفرم تخصصی</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border);">همه صاحبان حیوان</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border); color:var(--primary-dark);">تخصصی، در محل، امتیازدهی</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border); color:#A32D2D;">جدید، نیاز به اعتمادسازی</td>
+          </tr>
+          <tr>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border); font-weight:600;">اینستاگرام</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border);">شبکه اجتماعی</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border);">عمومی</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border);">رایگان، گسترده</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border); color:#A32D2D;">پراکنده، بدون تضمین کیفیت</td>
+          </tr>
+          <tr style="background:var(--bg-section);">
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border); font-weight:600;">دیوار / شیپور</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border);">آگهی آنلاین</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border);">عمومی</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border);">رایگان، پرکاربر</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border); color:#A32D2D;">بدون امتیازدهی، ناامن</td>
+          </tr>
+          <tr>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border); font-weight:600;">کلینیک سنتی</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border);">خدمت آفلاین</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border);">همه</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border);">اعتبار، تجهیزات</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border); color:#A32D2D;">نیاز به رفت‌وآمد، نوبت‌دهی</td>
+          </tr>
+          <tr style="background:var(--bg-section);">
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border); font-weight:600;">دوستان و آشنایان</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border);">غیررسمی</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border);">همه</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border);">رایگان، اعتماد</td>
+            <td style="padding:14px 20px; border-bottom:1px solid var(--border); color:#A32D2D;">همیشه در دسترس نیست</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Competitive Advantage -->
+  <div style="margin-top:24px; display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+    <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:24px;">
+      <h4 style="margin-bottom:16px; color:var(--primary);">✅ مزیت رقابتی پتیار</h4>
+      <ul style="font-size:14px; color:var(--text-muted); line-height:2.2; padding-right:16px;">
+        <li>تنها پلتفرم تخصصی حیوانات خانگی در ایران</li>
+        <li>سیستم امتیازدهی و اعتبارسنجی متخصصان</li>
+        <li>خدمت در محل — بزرگ‌ترین مزیت</li>
+        <li>پرداخت امن با ضمانت بازگشت وجه</li>
+        <li>همه خدمات یکجا</li>
+      </ul>
+    </div>
+    <div style="background:white; border:1px solid var(--border); border-radius:var(--radius); padding:24px;">
+      <h4 style="margin-bottom:16px; color:#A32D2D;">⚠️ تهدیدهای اصلی</h4>
+      <ul style="font-size:14px; color:var(--text-muted); line-height:2.2; padding-right:16px;">
+        <li>ورود اسنپ یا تپسی به این بازار</li>
+        <li>مقاومت متخصصان در پذیرش پلتفرم</li>
+        <li>کمبود متخصص در شهرهای کوچک</li>
+        <li>نگرانی کاربران از حریم خصوصی</li>
+        <li>مشکلات نظارتی و حقوقی</li>
+      </ul>
+    </div>
+  </div>
+
+</section>
+
+<!-- ===== CTA ===== -->
+<div class="cta-section">
+  <h2>حیوانتان منتظر است</h2>
+  <p>همین الان اولین درخواست خدمت خود را ثبت کنید</p>
+  <a href="demo.html" class="btn-white">← شروع کنید</a>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p>پتیار — ساخته‌شده با ❤️ برای حیوانات خانگی ایران</p>
+  <p style="margin-top:8px; font-size:12px;">پروژه درسی | دانشگاه یزد | <strong>حدیثه مرادی</strong> | شماره دانشجویی: ۴۰۱۴۱۱۹۳ | تجارت الکترونیک ۱۴۰۵</p>
+</footer>
+
+<script>
+  function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+  }
+  document.querySelectorAll('.nav-links a:not(.dropdown-toggle)').forEach(link => {
+      link.addEventListener('click', () => {
+          document.getElementById('navLinks').classList.remove('open');
+      });
+  });
+
+  function toggleDropdown(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      const parent = e.currentTarget.closest('.nav-dropdown');
+      parent.classList.toggle('open');
+  }
+  document.addEventListener('click', function(e) {
+      if (!e.target.closest('.nav-dropdown')) {
+          document.querySelectorAll('.nav-dropdown.open').forEach(el => el.classList.remove('open'));
+      }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دمو — درخواست خدمت پتیار</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav>
+    <a href="home.html" class="nav-logo"><span>🐾</span> پتیار</a>
+    <button class="nav-toggle" onclick="toggleNav()">☰</button>
+    <ul class="nav-links" id="navLinks">
+        <li class="nav-dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event)">
+                پرونده دیجیتال کسب و کار <span class="arrow">▾</span>
+            </a>
+            <ul class="dropdown-menu">
+                <li><a href="idea.html">ایده و جرقه اولیه</a></li>
+                <li><a href="maturity.html">بلوغ ایده</a></li>
+                <li><a href="value.html">تحلیل ارزش‌آفرینی</a></li>
+                <li><a href="bmc.html">بوم کسب‌وکار</a></li>
+                <li><a href="market.html">تحلیل بازار و مشتری</a></li>
+                <li><a href="competitors.html">تحلیل صنعت و رقبا</a></li>
+                <li><a href="marketing.html">طرح بازاریابی</a></li>
+                <li><a href="revenue.html">مدل درآمدی و ساختار هزینه</a></li>
+                <li><a href="intermediary.html">تحلیل واسطه‌گری و زنجیره ارزش</a></li>
+                <li><a href="roadmap.html">نقشه راه توسعه</a></li>
+            </ul>
+        </li>
+        <li><a href="home.html" class="nav-cta">درخواست خدمت</a></li>
+    </ul>
+</nav>
+
+<!-- ===== DEMO ===== -->
+<section style="background: var(--bg-section); min-height:calc(100vh - 72px); display:flex; flex-direction:column; justify-content:center;">
+    <div class="section-header">
+        <div class="section-label">دمو</div>
+        <h2>درخواست خدمت</h2>
+        <p>فرم زیر را پر کنید</p>
+    </div>
+    <div style="max-width:700px; margin:40px auto 0; background:white; border:1px solid var(--border); border-radius:var(--radius); padding:40px; box-shadow:var(--shadow); width:100%;">
+        <form id="requestForm" onsubmit="submitRequest(event)">
+            <div style="margin-bottom:24px;">
+                <label style="font-weight:600; font-size:14px; display:block; margin-bottom:8px;">نوع خدمت</label>
+                <select id="serviceType" style="width:100%; padding:12px 16px; border:1px solid var(--border); border-radius:var(--radius-sm); font-size:14px; background:white;">
+                    <option value="">انتخاب کنید...</option>
+                    <option value="دامپزشکی">دامپزشکی در محل</option>
+                    <option value="آرایش">آرایش و استحمام</option>
+                    <option value="پت‌سیتر">پت‌سیتر</option>
+                    <option value="مربی">مربی تربیت</option>
+                </select>
+            </div>
+            <div style="margin-bottom:24px;">
+                <label style="font-weight:600; font-size:14px; display:block; margin-bottom:8px;">آدرس دقیق</label>
+                <input type="text" id="address" placeholder="شهر، خیابان، پلاک..." style="width:100%; padding:12px 16px; border:1px solid var(--border); border-radius:var(--radius-sm); font-size:14px;">
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:24px;">
+                <div><label style="font-weight:600; font-size:14px; display:block; margin-bottom:8px;">تاریخ</label><input type="date" id="date" style="width:100%; padding:12px 16px; border:1px solid var(--border); border-radius:var(--radius-sm); font-size:14px;"></div>
+                <div><label style="font-weight:600; font-size:14px; display:block; margin-bottom:8px;">ساعت</label><input type="time" id="time" style="width:100%; padding:12px 16px; border:1px solid var(--border); border-radius:var(--radius-sm); font-size:14px;"></div>
+            </div>
+            <div style="margin-bottom:28px;">
+                <label style="font-weight:600; font-size:14px; display:block; margin-bottom:8px;">توضیحات اضافه (اختیاری)</label>
+                <textarea id="note" rows="3" placeholder="مثلاً: گربه من استرس دارد..." style="width:100%; padding:12px 16px; border:1px solid var(--border); border-radius:var(--radius-sm); font-size:14px; resize:vertical; font-family:inherit;"></textarea>
+            </div>
+            <button type="submit" style="width:100%; background:var(--primary); color:white; border:none; padding:14px; border-radius:var(--radius-sm); font-size:16px; font-weight:700; cursor:pointer; transition:all 0.2s;">ثبت درخواست</button>
+        </form>
+        <div id="demoResult" style="display:none; margin-top:20px; padding:16px; border-radius:var(--radius-sm); text-align:center; font-size:15px;"></div>
+    </div>
+    <p style="text-align:center; margin-top:20px; font-size:13px; color:var(--text-muted);">⚡ این یک نسخه دمو است و فقط برای نمایش تعامل ساخته شده.</p>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>پتیار — ساخته‌شده با ❤️ برای حیوانات خانگی ایران</p>
+    <p style="margin-top:8px; font-size:12px;">پروژه درسی | دانشگاه یزد | <strong>حدیثه مرادی</strong> | شماره دانشجویی: ۴۰۱۴۱۱۹۳ | تجارت الکترونیک ۱۴۰۵</p>
+</footer>
+
+<script>
+    function toggleNav() {
+        document.getElementById('navLinks').classList.toggle('open');
+    }
+    document.querySelectorAll('.nav-links a:not(.dropdown-toggle)').forEach(link => {
+        link.addEventListener('click', () => {
+            document.getElementById('navLinks').classList.remove('open');
+        });
+    });
+
+    function toggleDropdown(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        const parent = e.currentTarget.closest('.nav-dropdown');
+        parent.classList.toggle('open');
+    }
+    document.addEventListener('click', function(e) {
+        if (!e.target.closest('.nav-dropdown')) {
+            document.querySelectorAll('.nav-dropdown.open').forEach(el => el.classList.remove('open'));
+        }
+    });
+
+    function submitRequest(e) {
+        e.preventDefault();
+        const service = document.getElementById('serviceType').value;
+        const address = document.getElementById('address').value.trim();
+        const date = document.getElementById('date').value;
+        const time = document.getElementById('time').value;
+        const resultDiv = document.getElementById('demoResult');
+
+        if (!service || !address || !date || !time) {
+            resultDiv.style.display = 'block';
+            resultDiv.style.background = '#FCEBEB';
+            resultDiv.style.color = '#A32D2D';
+            resultDiv.innerHTML = '⚠️ لطفاً همه فیلدها را پر کنید.';
+            return;
+        }
+
+        resultDiv.style.display = 'block';
+        resultDiv.style.background = '#EAF3DE';
+        resultDiv.style.color = '#3B6D11';
+        resultDiv.innerHTML = '✅ درخواست شما با موفقیت ثبت شد!<br><span style="font-size:13px; font-weight:400;">خدمت: ' + service + ' | تاریخ: ' + date + ' | ساعت: ' + time + '</span>';
+
+        setTimeout(() => {
+            document.getElementById('requestForm').reset();
+            resultDiv.style.display = 'none';
+        }, 5000);
+    }
+</script>
+</body>
+</html>

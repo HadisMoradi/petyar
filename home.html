@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پتیار — خدمات حیوانات خانگی در محل شما</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav>
+    <a href="home.html" class="nav-logo"><span>🐾</span> پتیار</a>
+    <button class="nav-toggle" onclick="toggleNav()">☰</button>
+    <ul class="nav-links" id="navLinks">
+        <li class="nav-dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event)">
+                پرونده دیجیتال کسب و کار <span class="arrow">▾</span>
+            </a>
+            <ul class="dropdown-menu">
+                <li><a href="idea.html">ایده و جرقه اولیه</a></li>
+                <li><a href="maturity.html">بلوغ ایده</a></li>
+                <li><a href="value.html">تحلیل ارزش‌آفرینی</a></li>
+                <li><a href="bmc.html">بوم کسب‌وکار</a></li>
+                <li><a href="market.html">تحلیل بازار و مشتری</a></li>
+                <li><a href="competitors.html">تحلیل صنعت و رقبا</a></li>
+                <li><a href="marketing.html">طرح بازاریابی</a></li>
+                <li><a href="revenue.html">مدل درآمدی و ساختار هزینه</a></li>
+                <li><a href="intermediary.html">تحلیل واسطه‌گری و زنجیره ارزش</a></li>
+                <li><a href="roadmap.html">نقشه راه توسعه</a></li>
+            </ul>
+        </li>
+        <li><a href="home.html" class="nav-cta">خانه</a></li>
+    </ul>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="hero" class="full-width">
+    <div class="hero-inner">
+        <div>
+            <div class="hero-badge">🐾 اولین پلتفرم تخصصی در ایران</div>
+            <h1 class="hero-title">خدمات حیوانات خانگی<br><span class="highlight">در خانه شما</span></h1>
+            <p class="hero-desc">پتیار متخصصان معتبر دامپزشکی، آرایش، تربیت و نگهداری حیوانات را به درب خانه شما می‌آورد. بدون ترافیک، بدون استرس، با یک کلیک.</p>
+            <div class="hero-buttons">
+                <!-- این دکمه به صفحه دمو میرود -->
+                <a href="demo.html" class="btn-primary">← درخواست خدمت</a>
+                <a href="idea.html" class="btn-secondary">بیشتر بدانید</a>
+            </div>
+            <div style="display:flex; gap:32px; margin-top:48px; padding-top:32px; border-top:1px solid var(--border);">
+                <div><span style="font-size:24px;font-weight:800;color:var(--primary);">+۲۰۰</span><p style="font-size:13px;color:var(--text-muted);">متخصص فعال</p></div>
+                <div><span style="font-size:24px;font-weight:800;color:var(--primary);">۳۰ دقیقه</span><p style="font-size:13px;color:var(--text-muted);">میانگین زمان پاسخ</p></div>
+                <div><span style="font-size:24px;font-weight:800;color:var(--primary);">۴.۸ ⭐</span><p style="font-size:13px;color:var(--text-muted);">امتیاز متوسط</p></div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="service-card"><div class="service-icon icon-green">🩺</div><div class="service-info"><h4>دامپزشکی در محل</h4><p>ویزیت، واکسن، درمان</p></div><span class="service-badge">پرطرفدار</span></div>
+            <div class="service-card"><div class="service-icon icon-orange">✂️</div><div class="service-info"><h4>آرایش و استحمام</h4><p>آرایشگر حرفه‌ای</p></div></div>
+            <div class="service-card"><div class="service-icon icon-blue">🏠</div><div class="service-info"><h4>پت‌سیتر</h4><p>نگهداری در خانه</p></div></div>
+            <div class="service-card"><div class="service-icon icon-purple">🎓</div><div class="service-info"><h4>تربیت و رفتار</h4><p>مربی تخصصی</p></div></div>
+        </div>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ===== PROBLEM ===== -->
+<div class="section-bg">
+    <section>
+        <div class="section-header">
+            <div class="section-label">مشکل</div>
+            <h2>صاحبان حیوانات با چه چالش‌هایی روبرو هستند؟</h2>
+            <p>میلیون‌ها نفر در ایران حیوان خانگی دارند اما دسترسی به خدمات مناسب هنوز دشوار است</p>
+        </div>
+        <div class="problem-grid">
+            <div class="problem-card"><span class="problem-icon">🚗</span><h4>ترافیک و اتلاف وقت</h4><p style="color:var(--text-muted);margin-top:8px;font-size:14px;">رفت‌وآمد به کلینیک‌های دور، ساعت‌ها وقت می‌گیرد و حیوان را دچار استرس می‌کند.</p></div>
+            <div class="problem-card"><span class="problem-icon">🔍</span><h4>پراکندگی و عدم اطمینان</h4><p style="color:var(--text-muted);margin-top:8px;font-size:14px;">پیدا کردن متخصص معتبر از میان تبلیغات اینستاگرام و دیوار، ریسک و زمان زیادی می‌برد.</p></div>
+            <div class="problem-card"><span class="problem-icon">😰</span><h4>نبود تضمین کیفیت</h4><p style="color:var(--text-muted);margin-top:8px;font-size:14px;">هیچ سیستم امتیازدهی یا پشتیبانی وجود ندارد. کیفیت خدمت کاملاً نامعلوم است.</p></div>
+        </div>
+    </section>
+</div>
+
+<div class="divider"></div>
+
+<!-- ===== SOLUTION ===== -->
+<section>
+    <div class="section-header">
+        <div class="section-label">راه‌حل</div>
+        <h2>پتیار چه خدماتی ارائه می‌دهد؟</h2>
+        <p>تمام خدمات مورد نیاز حیوان شما، یکجا و در محل</p>
+    </div>
+    <div class="services-grid">
+        <div class="svc-card"><div class="svc-icon-big">🩺</div><div><h3>دامپزشکی در محل</h3><p style="color:var(--text-muted);margin-top:8px;font-size:14px;line-height:1.7;">دامپزشکان مجاز و مجرب برای ویزیت، واکسیناسیون، نمونه‌گیری و درمان در منزل شما حاضر می‌شوند.</p><div style="margin-top:12px;font-size:13px;color:var(--primary);font-weight:600;">از ۱۵۰ هزار تومان</div></div></div>
+        <div class="svc-card"><div class="svc-icon-big">✂️</div><div><h3>آرایش و استحمام</h3><p style="color:var(--text-muted);margin-top:8px;font-size:14px;line-height:1.7;">آرایشگران حرفه‌ای با تمام تجهیزات لازم به در خانه شما می‌آیند. مناسب برای تمام نژادها.</p><div style="margin-top:12px;font-size:13px;color:var(--primary);font-weight:600;">از ۱۲۰ هزار تومان</div></div></div>
+        <div class="svc-card"><div class="svc-icon-big">🏠</div><div><h3>پت‌سیتر امین</h3><p style="color:var(--text-muted);margin-top:8px;font-size:14px;line-height:1.7;">هنگام مسافرت، یک پت‌سیتر مورد اعتماد در خانه شما از حیوانتان مراقبت می‌کند.</p><div style="margin-top:12px;font-size:13px;color:var(--primary);font-weight:600;">روزی ۸۰ هزار تومان</div></div></div>
+        <div class="svc-card"><div class="svc-icon-big">🎓</div><div><h3>مربی تربیت</h3><p style="color:var(--text-muted);margin-top:8px;font-size:14px;line-height:1.7;">متخصصان رفتارشناسی برای آموزش اطاعت، رفع مشکلات رفتاری و آموزش تخصصی.</p><div style="margin-top:12px;font-size:13px;color:var(--primary);font-weight:600;">از ۲۰۰ هزار تومان</div></div></div>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ===== TRUST ===== -->
+<div class="section-bg">
+    <section>
+        <div class="section-header">
+            <div class="section-label">مزیت رقابتی</div>
+            <h2>چرا پتیار؟</h2>
+            <p>ما فقط متخصص را به شما معرفی نمی‌کنیم. کل تجربه را بهتر می‌کنیم.</p>
+        </div>
+        <div class="trust-grid">
+            <div class="trust-card"><span class="trust-icon">✅</span><h4>متخصصان تأییدشده</h4><p style="color:var(--text-muted);font-size:14px;margin-top:8px;">همه متخصصان مدرک‌ها و سوابق‌شان را تأیید می‌کنند. قبل از فعالیت در پتیار بررسی می‌شوند.</p></div>
+            <div class="trust-card"><span class="trust-icon">⭐</span><h4>سیستم امتیازدهی</h4><p style="color:var(--text-muted);font-size:14px;margin-top:8px;">بعد از هر خدمت، کاربر نظر و امتیاز می‌دهد. متخصص با امتیاز پایین از سامانه حذف می‌شود.</p></div>
+            <div class="trust-card"><span class="trust-icon">🔒</span><h4>پرداخت امن</h4><p style="color:var(--text-muted);font-size:14px;margin-top:8px;">پول شما تا تأیید خدمت نزد پتیار است. اگر مشکلی پیش بیاید، بازگشت وجه ضمانت‌شده است.</p></div>
+        </div>
+    </section>
+</div>
+
+<div class="divider"></div>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section>
+    <div class="section-header">
+        <div class="section-label">نظرات کاربران</div>
+        <h2>آنها چه می‌گویند؟</h2>
+    </div>
+    <div class="testimonials-grid">
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p class="testimonial-text">«دامپزشک ظرف ۴۰ دقیقه آمد خانه‌ام. سگم را معاینه کرد و واکسن زد. دیگر هرگز حیوانم را به کلینیک نمی‌برم!»</p><div class="testimonial-author"><div class="author-avatar">سم</div><div><div class="author-name">سارا محمدی</div><div class="author-pet">صاحب گلدن رتریور</div></div></div></div>
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p class="testimonial-text">«برای اولین بار با خیال راحت مسافرت رفتم. پت‌سیتر هر روز عکس گربه‌ام رو می‌فرستاد. عالی بود.»</p><div class="testimonial-author"><div class="author-avatar">ره</div><div><div class="author-name">رضا هاشمی</div><div class="author-pet">صاحب دو گربه</div></div></div></div>
+        <div class="testimonial-card"><div class="stars">★★★★☆</div><p class="testimonial-text">«آرایشگر تخصصی‌ای بود که قبلاً پیدا کردنش کلی وقت می‌برد. الان همیشه همون رو از پتیار رزرو می‌کنم.»</p><div class="testimonial-author"><div class="author-avatar">نک</div><div><div class="author-name">نیلوفر کریمی</div><div class="author-pet">صاحب پودل</div></div></div></div>
+    </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<div class="cta-section">
+    <h2>حیوانتان منتظر است</h2>
+    <p>همین الان اولین درخواست خدمت خود را ثبت کنید</p>
+    <!-- این هم به دمو میرود -->
+    <a href="demo.html" class="btn-white">← شروع کنید</a>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>پتیار — ساخته‌شده با ❤️ برای حیوانات خانگی ایران</p>
+    <p style="margin-top:8px; font-size:12px;">پروژه درسی | دانشگاه یزد | <strong>حدیثه مرادی</strong> | شماره دانشجویی: ۴۰۱۴۱۱۹۳ | تجارت الکترونیک ۱۴۰۵</p>
+</footer>
+
+<script>
+    function toggleNav() {
+        document.getElementById('navLinks').classList.toggle('open');
+    }
+    document.querySelectorAll('.nav-links a:not(.dropdown-toggle)').forEach(link => {
+        link.addEventListener('click', () => {
+            document.getElementById('navLinks').classList.remove('open');
+        });
+    });
+
+    function toggleDropdown(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        const parent = e.currentTarget.closest('.nav-dropdown');
+        parent.classList.toggle('open');
+    }
+    document.addEventListener('click', function(e) {
+        if (!e.target.closest('.nav-dropdown')) {
+            document.querySelectorAll('.nav-dropdown.open').forEach(el => el.classList.remove('open'));
+        }
+    });
+</script>
+</body>
+</html>
